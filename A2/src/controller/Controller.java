@@ -29,8 +29,8 @@ public class Controller {
         repo.logPrgStateExec();
 
         if (displayFlag) {
-            System.out.println("Initial State:");
-            System.out.println(prg);
+            IO.println("Initial State:");
+            IO.println(prg);
         }
 
         while (prg.isNotCompleted()) {
@@ -39,14 +39,14 @@ public class Controller {
             repo.logPrgStateExec();
 
             if (displayFlag) {
-                System.out.println("After Step:");
-                System.out.println(prg);
+                IO.println("After Step:");
+                IO.println(prg);
             }
         }
 
         if (!displayFlag) {
-            System.out.println("Final State:");
-            System.out.println(prg);
+            IO.println("Final State:");
+            IO.println(prg);
         }
     }
 }
