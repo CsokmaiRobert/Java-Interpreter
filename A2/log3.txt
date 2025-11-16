@@ -1,0 +1,98 @@
+=== Execution Stack ===
+(bool flag;(int v;(flag=true;((IF(flag) THEN(v=2)ELSE(v=3));Print(v)))))
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int v;(flag=true;((IF(flag) THEN(v=2)ELSE(v=3));Print(v))))
+bool flag
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int v;(flag=true;((IF(flag) THEN(v=2)ELSE(v=3));Print(v))))
+=== Symbol Table ===
+flag --> false
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(flag=true;((IF(flag) THEN(v=2)ELSE(v=3));Print(v)))
+int v
+=== Symbol Table ===
+flag --> false
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(flag=true;((IF(flag) THEN(v=2)ELSE(v=3));Print(v)))
+=== Symbol Table ===
+flag --> false
+v --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+((IF(flag) THEN(v=2)ELSE(v=3));Print(v))
+flag=true
+=== Symbol Table ===
+flag --> false
+v --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+((IF(flag) THEN(v=2)ELSE(v=3));Print(v))
+=== Symbol Table ===
+flag --> true
+v --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+Print(v)
+(IF(flag) THEN(v=2)ELSE(v=3))
+=== Symbol Table ===
+flag --> true
+v --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+Print(v)
+v=2
+=== Symbol Table ===
+flag --> true
+v --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+Print(v)
+=== Symbol Table ===
+flag --> true
+v --> 2
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+=== Symbol Table ===
+flag --> true
+v --> 2
+=== Output ===
+2
+=== File Table ===
+====================================
+
