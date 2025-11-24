@@ -1,0 +1,348 @@
+=== Execution Stack ===
+(int a;(int b;(a=5;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))))))
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int b;(a=5;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))))))
+int a
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int b;(a=5;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))))))
+=== Symbol Table ===
+a --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(a=5;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))))
+int b
+=== Symbol Table ===
+a --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(a=5;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))))
+=== Symbol Table ===
+a --> 0
+b --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))))
+a=5
+=== Symbol Table ===
+a --> 0
+b --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))))
+=== Symbol Table ===
+a --> 5
+b --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))
+b=10
+=== Symbol Table ===
+a --> 5
+b --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))
+=== Symbol Table ===
+a --> 5
+b --> 10
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))
+nop
+=== Symbol Table ===
+a --> 5
+b --> 10
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))
+=== Symbol Table ===
+a --> 5
+b --> 10
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+Print(1)
+=== Symbol Table ===
+a --> 5
+b --> 10
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+=== Symbol Table ===
+a --> 5
+b --> 10
+=== Output ===
+1
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int a;(int b;(a=0;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))))))
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int b;(a=0;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))))))
+int a
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int b;(a=0;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))))))
+=== Symbol Table ===
+a --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(a=0;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))))
+int b
+=== Symbol Table ===
+a --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(a=0;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))))
+=== Symbol Table ===
+a --> 0
+b --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))))
+a=0
+=== Symbol Table ===
+a --> 0
+b --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))))
+=== Symbol Table ===
+a --> 0
+b --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))
+b=10
+=== Symbol Table ===
+a --> 0
+b --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))
+=== Symbol Table ===
+a --> 0
+b --> 10
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))
+nop
+=== Symbol Table ===
+a --> 0
+b --> 10
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))
+=== Symbol Table ===
+a --> 0
+b --> 10
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+Print(0)
+=== Symbol Table ===
+a --> 0
+b --> 10
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+=== Symbol Table ===
+a --> 0
+b --> 10
+=== Output ===
+0
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int a;(int b;(a=5;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))))))
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int b;(a=5;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))))))
+int a
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int b;(a=5;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))))))
+=== Symbol Table ===
+a --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(a=5;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))))
+int b
+=== Symbol Table ===
+a --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(a=5;(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))))
+=== Symbol Table ===
+a --> 0
+b --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))))
+a=5
+=== Symbol Table ===
+a --> 0
+b --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(b=10;(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))))
+=== Symbol Table ===
+a --> 5
+b --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))
+b=10
+=== Symbol Table ===
+a --> 5
+b --> 0
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(nop;(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0))))
+=== Symbol Table ===
+a --> 5
+b --> 10
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))
+nop
+=== Symbol Table ===
+a --> 5
+b --> 10
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(IF(a < b and a != 0) THEN(Print(1))ELSE(Print(0)))
+=== Symbol Table ===
+a --> 5
+b --> 10
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+Print(1)
+=== Symbol Table ===
+a --> 5
+b --> 10
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+=== Symbol Table ===
+a --> 5
+b --> 10
+=== Output ===
+1
+=== File Table ===
+====================================
+

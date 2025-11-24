@@ -2,8 +2,8 @@ package model.expression;
 
 import model.exception.MyException;
 import model.adt.IMyDictionary;
+import model.adt.IMyHeap;
 import model.type.IntType;
-import model.type.BoolType;
 import model.value.IValue;
 import model.value.IntValue;
 import model.value.BoolValue;
@@ -19,9 +19,9 @@ public class RelationalExp implements IExp {
         this.operator = operator;
     }
 
-    public IValue eval(IMyDictionary<String, IValue> tbl) throws MyException {
-        IValue v1 = e1.eval(tbl);
-        IValue v2 = e2.eval(tbl);
+    public IValue eval(IMyDictionary<String, IValue> tbl, IMyHeap<Integer, IValue> heap) throws MyException {
+        IValue v1 = e1.eval(tbl, heap);
+        IValue v2 = e2.eval(tbl, heap);
 
         if (!v1.getType().equals(new IntType()))
             throw new MyException("First operand is not an integer.");

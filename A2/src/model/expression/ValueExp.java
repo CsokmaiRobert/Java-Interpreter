@@ -1,8 +1,10 @@
 package model.expression;
 
 import model.adt.IMyDictionary;
+import model.adt.IMyHeap;
 import model.exception.MyException;
 import model.value.IValue;
+
 
 public class ValueExp implements IExp {
     private final IValue value;
@@ -11,7 +13,8 @@ public class ValueExp implements IExp {
         this.value = value;
     }
 
-    public IValue eval(IMyDictionary<String, IValue> symTable) throws MyException {
+    public IValue eval(IMyDictionary<String, IValue> symTable,
+                       IMyHeap<Integer, IValue> heap) throws MyException {
         return value;
     }
 

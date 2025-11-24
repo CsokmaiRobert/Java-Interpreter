@@ -19,7 +19,7 @@ public class AssignStmt implements IStmt {
         IMyDictionary<String, IValue> tbl = state.getSymTable();
 
         if (tbl.isDefined(id)) {
-            IValue val = exp.eval(tbl);
+            IValue val = exp.eval(tbl, state.getHeap());
             IValue idVal = tbl.get(id);
 
             if (val.getType().equals(idVal.getType())) {

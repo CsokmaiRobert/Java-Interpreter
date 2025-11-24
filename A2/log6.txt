@@ -1,0 +1,588 @@
+=== Execution Stack ===
+(Ref(int) v;(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5)))))
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5))))
+Ref(int) v
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5))))
+Ref(int) v
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5))))
+=== Symbol Table ===
+v --> (0, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5))))
+=== Symbol Table ===
+v --> (0, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(Print(rH(v));(wH(v,30);Print(rH(v)+5)))
+new(v,20)
+=== Symbol Table ===
+v --> (0, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(Print(rH(v));(wH(v,30);Print(rH(v)+5)))
+new(v,20)
+=== Symbol Table ===
+v --> (0, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(Print(rH(v));(wH(v,30);Print(rH(v)+5)))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(Print(rH(v));(wH(v,30);Print(rH(v)+5)))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(wH(v,30);Print(rH(v)+5))
+Print(rH(v))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(wH(v,30);Print(rH(v)+5))
+Print(rH(v))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(wH(v,30);Print(rH(v)+5))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(wH(v,30);Print(rH(v)+5))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+Print(rH(v)+5)
+wH(v,30)
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+Print(rH(v)+5)
+wH(v,30)
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+Print(rH(v)+5)
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 30
+====================================
+
+=== Execution Stack ===
+Print(rH(v)+5)
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 30
+====================================
+
+=== Execution Stack ===
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+35
+=== File Table ===
+=== Heap ===
+1 -> 30
+====================================
+
+=== Execution Stack ===
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+35
+=== File Table ===
+=== Heap ===
+1 -> 30
+====================================
+
+=== Execution Stack ===
+(Ref(int) v;(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5)))))
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5))))
+Ref(int) v
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5))))
+Ref(int) v
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5))))
+=== Symbol Table ===
+v --> (0, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5))))
+=== Symbol Table ===
+v --> (0, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(Print(rH(v));(wH(v,30);Print(rH(v)+5)))
+new(v,20)
+=== Symbol Table ===
+v --> (0, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(Print(rH(v));(wH(v,30);Print(rH(v)+5)))
+new(v,20)
+=== Symbol Table ===
+v --> (0, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(Print(rH(v));(wH(v,30);Print(rH(v)+5)))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(Print(rH(v));(wH(v,30);Print(rH(v)+5)))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(wH(v,30);Print(rH(v)+5))
+Print(rH(v))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(wH(v,30);Print(rH(v)+5))
+Print(rH(v))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(wH(v,30);Print(rH(v)+5))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(wH(v,30);Print(rH(v)+5))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+Print(rH(v)+5)
+wH(v,30)
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+Print(rH(v)+5)
+wH(v,30)
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+Print(rH(v)+5)
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 30
+====================================
+
+=== Execution Stack ===
+Print(rH(v)+5)
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 30
+====================================
+
+=== Execution Stack ===
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+35
+=== File Table ===
+=== Heap ===
+1 -> 30
+====================================
+
+=== Execution Stack ===
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+35
+=== File Table ===
+=== Heap ===
+1 -> 30
+====================================
+
+=== Execution Stack ===
+(Ref(int) v;(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5)))))
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5))))
+Ref(int) v
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5))))
+Ref(int) v
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5))))
+=== Symbol Table ===
+v --> (0, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(new(v,20);(Print(rH(v));(wH(v,30);Print(rH(v)+5))))
+=== Symbol Table ===
+v --> (0, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(Print(rH(v));(wH(v,30);Print(rH(v)+5)))
+new(v,20)
+=== Symbol Table ===
+v --> (0, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(Print(rH(v));(wH(v,30);Print(rH(v)+5)))
+new(v,20)
+=== Symbol Table ===
+v --> (0, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+====================================
+
+=== Execution Stack ===
+(Print(rH(v));(wH(v,30);Print(rH(v)+5)))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(Print(rH(v));(wH(v,30);Print(rH(v)+5)))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(wH(v,30);Print(rH(v)+5))
+Print(rH(v))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(wH(v,30);Print(rH(v)+5))
+Print(rH(v))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(wH(v,30);Print(rH(v)+5))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+(wH(v,30);Print(rH(v)+5))
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+Print(rH(v)+5)
+wH(v,30)
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+Print(rH(v)+5)
+wH(v,30)
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 20
+====================================
+
+=== Execution Stack ===
+Print(rH(v)+5)
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 30
+====================================
+
+=== Execution Stack ===
+Print(rH(v)+5)
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+=== File Table ===
+=== Heap ===
+1 -> 30
+====================================
+
+=== Execution Stack ===
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+35
+=== File Table ===
+=== Heap ===
+1 -> 30
+====================================
+
+=== Execution Stack ===
+=== Symbol Table ===
+v --> (1, int)
+=== Output ===
+20
+35
+=== File Table ===
+=== Heap ===
+1 -> 30
+====================================
+

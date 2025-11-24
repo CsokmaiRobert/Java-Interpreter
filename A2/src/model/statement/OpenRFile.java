@@ -19,7 +19,7 @@ public class OpenRFile implements IStmt {
     }
 
     public PrgState execute(PrgState state) throws MyException {
-        IValue val = exp.eval(state.getSymTable());
+        IValue val = exp.eval(state.getSymTable(), state.getHeap());
         if (!(val instanceof StringValue fileName))
             throw new MyException("OpenRFile: expression is not a string.");
 

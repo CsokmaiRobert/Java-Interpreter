@@ -10,12 +10,14 @@ public class PrgState {
     private final IMyDictionary<String, IValue> symTable;
     private final IMyList<IValue> out;
     private final IFileTable fileTable;
+    private final IMyHeap<Integer,IValue> heap;
 
     public PrgState(IMyStack<IStmt> stk, IMyDictionary<String, IValue> symtbl, IMyList<IValue> out,
-                    IFileTable fileTable, IStmt prg) {
+                    IFileTable fileTable, IMyHeap<Integer, IValue> heap, IStmt prg) {
         this.exeStack = stk;
         this.symTable = symtbl;
         this.out = out;
+        this.heap = heap;
         this.exeStack.push(prg);
         this.fileTable = fileTable;
     }
@@ -36,6 +38,8 @@ public class PrgState {
         return fileTable;
     }
 
+    public IMyHeap<Integer,IValue> getHeap() { return heap; }
+
     public boolean isNotCompleted() {
         return !exeStack.isEmpty();
     }
@@ -46,6 +50,7 @@ public class PrgState {
                 "\nSymbol Table: " + symTable +
                 "\nOutput List: " + out.getList() +
                 "\nFile Table: " + fileTable.getContent() +
+                "\nHeap: " + heap.getContent() +
                 "\n";
     }
 }

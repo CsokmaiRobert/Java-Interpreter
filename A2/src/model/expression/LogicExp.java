@@ -2,6 +2,7 @@ package model.expression;
 
 import model.exception.MyException;
 import model.adt.IMyDictionary;
+import model.adt.IMyHeap;
 import model.type.BoolType;
 import model.value.BoolValue;
 import model.value.IValue;
@@ -17,11 +18,11 @@ public class LogicExp implements IExp {
         this.operator = operator;
     }
 
-    public IValue eval(IMyDictionary<String, IValue> tbl) throws MyException {
+    public IValue eval(IMyDictionary<String, IValue> tbl, IMyHeap<Integer, IValue> heap) throws MyException {
         IValue v1, v2;
-        v1 = e1.eval(tbl);
+        v1 = e1.eval(tbl, heap);
         if (v1.getType().equals(new BoolType())) {
-            v2 = e2.eval(tbl);
+            v2 = e2.eval(tbl, heap);
             if (v2.getType().equals(new BoolType())) {
                 BoolValue b1 = (BoolValue) v1;
                 BoolValue b2 = (BoolValue) v2;

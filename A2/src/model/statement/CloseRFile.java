@@ -18,7 +18,7 @@ public class CloseRFile implements IStmt {
     }
 
     public PrgState execute(PrgState state) throws MyException {
-        IValue val = exp.eval(state.getSymTable());
+        IValue val = exp.eval(state.getSymTable(), state.getHeap());
         if (!(val instanceof StringValue fileName))
             throw new MyException("CloseRFile: expression is not a string.");
 

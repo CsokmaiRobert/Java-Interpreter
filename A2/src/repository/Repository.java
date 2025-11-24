@@ -42,6 +42,10 @@ public class Repository implements IRepository {
             logFile.println("=== File Table ===");
             prg.getFileTable().getContent().forEach((k, v) -> logFile.println(k.getVal()));
 
+            logFile.println("=== Heap ===");
+            prg.getHeap().getContent().forEach((k,v) -> logFile.println(k + " -> " + v.toString()));
+
+
             logFile.println("====================================\n");
 
         } catch (IOException e) {

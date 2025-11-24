@@ -20,7 +20,7 @@ public class IfStmt implements IStmt {
     }
 
     public PrgState execute(PrgState state) throws MyException {
-        IValue cond = exp.eval(state.getSymTable());
+        IValue cond = exp.eval(state.getSymTable(), state.getHeap());
         IMyStack<IStmt> stack = state.getExeStack();
 
         if (!cond.getType().equals(new BoolType())) {

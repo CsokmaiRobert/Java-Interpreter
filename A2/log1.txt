@@ -176,3 +176,492 @@ varc --> 50
 === File Table ===
 ====================================
 
+=== Execution Stack ===
+(string varf;(varf=test.in;(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))))))
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(varf=test.in;(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))))))
+string varf
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(varf=test.in;(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))))))
+=== Symbol Table ===
+varf --> 
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))))
+varf=test.in
+=== Symbol Table ===
+varf --> 
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))))
+=== Symbol Table ===
+varf --> test.in
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))))
+openRFile(varf)
+=== Symbol Table ===
+varf --> test.in
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))))
+=== Symbol Table ===
+varf --> test.in
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))
+int varc
+=== Symbol Table ===
+varf --> test.in
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))
+=== Symbol Table ===
+varf --> test.in
+varc --> 0
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))
+readFile(varf, varc)
+=== Symbol Table ===
+varf --> test.in
+varc --> 0
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))
+=== Symbol Table ===
+varf --> test.in
+varc --> 15
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(readFile(varf, varc);(Print(varc);closeRFile(varf)))
+Print(varc)
+=== Symbol Table ===
+varf --> test.in
+varc --> 15
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(readFile(varf, varc);(Print(varc);closeRFile(varf)))
+=== Symbol Table ===
+varf --> test.in
+varc --> 15
+=== Output ===
+15
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(Print(varc);closeRFile(varf))
+readFile(varf, varc)
+=== Symbol Table ===
+varf --> test.in
+varc --> 15
+=== Output ===
+15
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(Print(varc);closeRFile(varf))
+=== Symbol Table ===
+varf --> test.in
+varc --> 50
+=== Output ===
+15
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+closeRFile(varf)
+Print(varc)
+=== Symbol Table ===
+varf --> test.in
+varc --> 50
+=== Output ===
+15
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+closeRFile(varf)
+=== Symbol Table ===
+varf --> test.in
+varc --> 50
+=== Output ===
+15
+50
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+=== Symbol Table ===
+varf --> test.in
+varc --> 50
+=== Output ===
+15
+50
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(string varf;(varf=test.in;(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))))))
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(varf=test.in;(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))))))
+string varf
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(varf=test.in;(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))))))
+=== Symbol Table ===
+varf --> 
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))))
+varf=test.in
+=== Symbol Table ===
+varf --> 
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))))
+=== Symbol Table ===
+varf --> test.in
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))))
+openRFile(varf)
+=== Symbol Table ===
+varf --> test.in
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))))
+=== Symbol Table ===
+varf --> test.in
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))
+int varc
+=== Symbol Table ===
+varf --> test.in
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))
+=== Symbol Table ===
+varf --> test.in
+varc --> 0
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))
+readFile(varf, varc)
+=== Symbol Table ===
+varf --> test.in
+varc --> 0
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))
+=== Symbol Table ===
+varf --> test.in
+varc --> 15
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(readFile(varf, varc);(Print(varc);closeRFile(varf)))
+Print(varc)
+=== Symbol Table ===
+varf --> test.in
+varc --> 15
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(readFile(varf, varc);(Print(varc);closeRFile(varf)))
+=== Symbol Table ===
+varf --> test.in
+varc --> 15
+=== Output ===
+15
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(Print(varc);closeRFile(varf))
+readFile(varf, varc)
+=== Symbol Table ===
+varf --> test.in
+varc --> 15
+=== Output ===
+15
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(Print(varc);closeRFile(varf))
+=== Symbol Table ===
+varf --> test.in
+varc --> 0
+=== Output ===
+15
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+closeRFile(varf)
+Print(varc)
+=== Symbol Table ===
+varf --> test.in
+varc --> 0
+=== Output ===
+15
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+closeRFile(varf)
+=== Symbol Table ===
+varf --> test.in
+varc --> 0
+=== Output ===
+15
+0
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+=== Symbol Table ===
+varf --> test.in
+varc --> 0
+=== Output ===
+15
+0
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(string varf;(varf=test.in;(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))))))
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(varf=test.in;(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))))))
+string varf
+=== Symbol Table ===
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(varf=test.in;(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))))))
+=== Symbol Table ===
+varf --> 
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))))
+varf=test.in
+=== Symbol Table ===
+varf --> 
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(openRFile(varf);(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))))
+=== Symbol Table ===
+varf --> test.in
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))))
+openRFile(varf)
+=== Symbol Table ===
+varf --> test.in
+=== Output ===
+=== File Table ===
+====================================
+
+=== Execution Stack ===
+(int varc;(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))))
+=== Symbol Table ===
+varf --> test.in
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))
+int varc
+=== Symbol Table ===
+varf --> test.in
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(readFile(varf, varc);(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf)))))
+=== Symbol Table ===
+varf --> test.in
+varc --> 0
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))
+readFile(varf, varc)
+=== Symbol Table ===
+varf --> test.in
+varc --> 0
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(Print(varc);(readFile(varf, varc);(Print(varc);closeRFile(varf))))
+=== Symbol Table ===
+varf --> test.in
+varc --> 15
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(readFile(varf, varc);(Print(varc);closeRFile(varf)))
+Print(varc)
+=== Symbol Table ===
+varf --> test.in
+varc --> 15
+=== Output ===
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(readFile(varf, varc);(Print(varc);closeRFile(varf)))
+=== Symbol Table ===
+varf --> test.in
+varc --> 15
+=== Output ===
+15
+=== File Table ===
+test.in
+====================================
+
+=== Execution Stack ===
+(Print(varc);closeRFile(varf))
+readFile(varf, varc)
+=== Symbol Table ===
+varf --> test.in
+varc --> 15
+=== Output ===
+15
+=== File Table ===
+test.in
+====================================
+
